@@ -3,12 +3,8 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "ts-node": {
-    "esm": true
-  },
   "scripts": {
     "dev": "vite --host",
-    "dev:server": "nodemon --exec tsx src/server.ts",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
@@ -23,33 +19,22 @@
     "axios": "^1.9.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "cors": "^2.8.5",
-    "dotenv": "^16.4.7",
-    "express": "^4.21.2",
-    "firebase": "^11.3.1",
     "framer-motion": "^12.4.3",
     "highlight.js": "^11.11.1",
     "lucide": "^0.479.0",
     "lucide-react": "^0.475.0",
-    "mongodb": "^6.16.0",
-    "mongoose": "^8.10.1",
     "motion": "^12.23.3",
-    "nodemon": "^3.1.9",
     "prismjs": "^1.30.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "react-router": "^7.1.5",
     "react-syntax-highlighter": "^15.6.1",
     "react-toastify": "^11.0.3",
     "styled-components": "^6.1.15",
     "tailwind-merge": "^3.3.1",
-    "tailwindcss-animate": "^1.0.7",
-    "tsx": "^4.19.3"
+    "tailwindcss-animate": "^1.0.7"
   },
   "devDependencies": {
     "@eslint/js": "^9.19.0",
-    "@types/cors": "^2.8.17",
-    "@types/express": "^5.0.0",
     "@types/node": "^22.13.4",
     "@types/prismjs": "^1.26.5",
     "@types/react": "^19.0.8",
@@ -63,7 +48,6 @@
     "globals": "^15.14.0",
     "postcss": "^8.5.2",
     "tailwindcss": "^3.4.17",
-    "ts-node": "^10.9.2",
     "typescript": "~5.7.2",
     "typescript-eslint": "^8.22.0",
     "vite": "^6.1.0"

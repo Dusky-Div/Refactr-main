@@ -2,7 +2,6 @@ import { Zap } from "lucide-react";
 import SideNavAddButton from "../atoms/SideNavAddButton";
 import SideNavSearchButton from "../atoms/SideNavSearchButton";
 import SideNavList from "../molecules/SideNavList";
-import LogoutButton from "../atoms/LogoutButton";
 
 const SideNav = () => {
   return (
@@ -18,7 +17,6 @@ const SideNav = () => {
         <SideNavSearchButton />
       </div>
       <SideNavList />
-      <LogoutButton />
     </div>
   );
 };
